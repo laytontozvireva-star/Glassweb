@@ -1,0 +1,122 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Glasses Shop</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>Vision Glasses</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#purchase">Purchase</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <h2>Stylish Glasses for Everyone</h2>
+        <p>Find your perfect pair today!</p>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400" alt="">
+            <h3>Classic Glasses</h3>
+            <p>$50</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?w=400" alt="">
+            <h3>Modern Glasses</h3>
+            <p>$70</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400" alt="">
+            <h3>Luxury Glasses</h3>
+            <p>$120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400" alt="">
+            <h3>Sport Glasses</h3>
+            <p>$65</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1582142306909-195724d33d1c?w=400" alt="">
+            <h3>Transparent Frames</h3>
+            <p>$55</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=400" alt="">
+            <h3>Fashion Glasses</h3>
+            <p>$80</p>
+        </div>
+
+    </section>
+
+    <!-- PURCHASE SECTION -->
+    <section id="purchase" class="purchase">
+
+        <h2>Purchase Your Glasses</h2>
+
+        <form>
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Select Glasses</label>
+
+            <select>
+                <option>Classic Glasses - $50</option>
+                <option>Modern Glasses - $70</option>
+                <option>Luxury Glasses - $120</option>
+                <option>Sport Glasses - $65</option>
+                <option>Transparent Frames - $55</option>
+                <option>Fashion Glasses - $80</option>
+            </select>
+
+            <label>Quantity</label>
+            <input type="number" min="1">
+
+            <button type="submit">Buy Now</button>
+
+        </form>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            Vision Glasses is an online shop that sells stylish,
+            affordable and high-quality glasses.
+        </p>
+
+        <p>
+            We provide modern, luxury and classic frames
+            for all customers.
+        </p>
+
+    </section>
+
+</body>
+</html>
